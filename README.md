@@ -4,6 +4,8 @@ A command-line companion for MPD and myMPD. It uses the current MPD queue
 and library. Python 3 is required. By default it connects to MPD at
 `127.0.0.1:6600`. Put connection options before the command.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 ```sh
 python3 listening.py save evening.json
 python3 listening.py resume evening.json
